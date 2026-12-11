@@ -1,0 +1,21 @@
+{
+  "name": "exchange-crypto-usaha-music-mongodb",
+  "version": "1.0.0",
+  "description": "REST API Exchange Crypto menggunakan Express.js dan MongoDB Native Driver, mengikuti pola proyek Usaha Studio Music.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "check": "node --check server.js && node --check db.js && node --check collections.js && node --check routes/aggregations.js && node --check scripts/check-db.js",
+    "check:db": "node scripts/check-db.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.3.0",
+    "mongodb": "^7.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

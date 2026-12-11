@@ -1,0 +1,34 @@
+@baseUrl = http://localhost:3000
+
+### API info
+GET {{baseUrl}}/
+
+### Health
+GET {{baseUrl}}/api/health
+
+### Daftar collection
+GET {{baseUrl}}/api/resources
+
+### Dashboard
+GET {{baseUrl}}/api/dashboard
+
+### READ pengguna
+GET {{baseUrl}}/api/pengguna
+
+### Filter pengguna NASABAH AKTIF
+GET {{baseUrl}}/api/pengguna?peran=NASABAH&status_akun=AKTIF
+
+### Sort pesanan
+GET {{baseUrl}}/api/pesanan?sortBy=jumlah_aset&dir=desc
+
+### Aggregation pengguna per peran
+GET {{baseUrl}}/api/aggregations/pengguna-peran
+
+### Aggregation pesanan per status
+GET {{baseUrl}}/api/aggregations/pesanan-status
+
+### Aggregation ringkasan transaksi
+GET {{baseUrl}}/api/aggregations/transaksi-ringkasan
+
+### Aggregation saldo per aset
+GET {{baseUrl}}/api/aggregations/saldo-aset
